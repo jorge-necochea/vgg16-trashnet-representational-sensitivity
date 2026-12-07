@@ -27,6 +27,10 @@ No computation, verdict, or interpretation decision changed. Sixteen tables are 
 
 E1 was added after the addendum was frozen. It reports centered linear CKA for the original zoom and all three controls using the audited v3 implementation and the same 2,000 frozen bootstrap resamples. The outputs include blockwise CKA, Block1-minus-Block5 differences, and paired differences between each control and the original zoom. The audited archives are available as the [code ZIP](cka_zoom_v1_1.zip) and the [results ZIP](analisis_cka_zoom_v1.zip).
 
+### Round 2 normalization uncertainty
+
+The [Round 2 analysis archive](jimaging-4632369_analisis_incertidumbre_ronda2.zip) contains the unrounded F1 intervals for both reference treatments, the paired contrasts, the threshold grid, and the analysis and figure scripts. The analysis reuses the 2,000 frozen class-stratified bootstrap resamples. The archive includes reproduction instructions and checksums. Recomputing the intervals requires the audited original embedding NPZ identified in the README inside the archive.
+
 ## Verify the results
 
 From this directory, run the following commands in a shell with `sha256sum`.
